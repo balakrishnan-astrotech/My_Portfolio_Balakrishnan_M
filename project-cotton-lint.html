@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cotton-Lint Monitoring System — Project | Balakrishnan M</title>
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <meta name="description"
+    content="A low-cost PCB-based optical monitoring prototype developed to investigate cotton-lint accumulation using IR sensors, Arduino Uno, and visual and audible alerts.">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="projects">
+
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav">
+
+      <a href="index.html" class="brand">
+        <span class="brand-mark">&gt;</span> Balakrishnan M
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks">
+        Menu
+      </button>
+
+      <ul class="nav-links" id="navlinks">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="about.html" data-page="about">About</a></li>
+        <li><a href="skills.html" data-page="skills">Skills</a></li>
+        <li><a href="projects.html" data-page="projects">Projects</a></li>
+        <li><a href="internship.html" data-page="internship">Internship</a></li>
+        <li><a href="astronomy.html" data-page="astronomy">Astronomy</a></li>
+        <li><a href="certifications.html" data-page="certifications">Certifications</a></li>
+        <li><a href="achievements.html" data-page="achievements">Achievements</a></li>
+        <li><a href="contact.html" data-page="contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PROJECT INTRODUCTION -->
+    <section class="page-hero wrap">
+
+      <div class="crumb">
+        <a href="projects.html">Projects</a> / Cotton-Lint Monitoring System
+      </div>
+
+      <span class="kicker">PCB design · Embedded systems · Robotics & Automation</span>
+
+      <h1>Low-Cost Optical Monitoring System for Cotton-Lint Accumulation</h1>
+
+      <p>
+        A PCB-based experimental prototype developed to investigate
+        cotton-lint accumulation on a miniature filter using infrared
+        sensor responses. The system uses an Arduino Uno to process
+        sensor inputs and provide staged visual and audible alerts
+        for filter-condition monitoring.
+      </p>
+
+      <div class="tags" style="margin-top:14px;">
+        <span class="tag">Arduino Uno</span>
+        <span class="tag">IR Sensors</span>
+        <span class="tag">PCB Design</span>
+        <span class="tag">KiCad</span>
+        <span class="tag">Embedded C</span>
+        <span class="tag">Electronics</span>
+      </div>
+
+    </section>
+
+
+    <section class="section wrap">
+
+      <!-- PROJECT IMAGE -->
+    <div class="gallery-slot" style="margin-bottom:44px;">
+        
+        <img class="appcg-screen" src="images/team-photo.png"
+          alt="Physical prototype of the cotton-lint optical monitoring system">
+
+      </div>
+
+      
+      <div class="gallery-slot" style="margin-bottom:44px;">
+        
+        <img class="appcg-screen" src="images/cotton-lint-prototype.png"
+          alt="Physical prototype of the cotton-lint optical monitoring system">
+
+      </div>
+
+
+      <!-- PROJECT OVERVIEW -->
+      <div class="card">
+
+        <h3>Project overview</h3>
+
+        <p>
+          The Low-Cost Optical Monitoring System for Cotton-Lint
+          Accumulation is an experimental electronics prototype
+          developed as part of the TN Skills Hackathon – PCB Design
+          and Testing.
+        </p>
+
+        <p>
+          The system uses two infrared (IR) sensor modules positioned
+          around an experimental sensing arrangement to investigate
+          optical changes associated with cotton-lint accumulation.
+          An Arduino Uno R3 processes the sensor states and controls
+          three status LEDs and a buzzer to indicate different
+          experimental conditions.
+        </p>
+
+        <p>
+          The electronic circuit was designed using KiCad, followed
+          by PCB fabrication, component soldering, assembly and
+          experimental testing.
+        </p>
+
+      </div>
+
+
+      <!-- PURPOSE -->
+      <div class="card">
+
+        <h3>Purpose</h3>
+
+        <p>
+          Cotton-lint accumulation on filters can affect their
+          operating condition and create a need for periodic
+          inspection and maintenance.
+        </p>
+
+        <p>
+          The objective of this project was to develop a low-cost
+          electronic prototype that investigates optical sensor
+          responses under different obstruction conditions and
+          translates those responses into understandable visual
+          and audible alerts.
+        </p>
+
+        <p>
+          The project also provided practical experience in
+          electronic circuit design, PCB development, microcontroller
+          programming, hardware integration and experimental
+          verification.
+        </p>
+
+      </div>
+
+
+      <!-- SYSTEM ARCHITECTURE -->
+      <div class="card">
+
+        <h3>System architecture</h3>
+
+        <div class="kv">
+
+          <div class="kv-row">
+            <dt>Power supply</dt>
+            <dd>
+              9 V battery supplying power to the experimental
+              electronic system.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Input section</dt>
+            <dd>
+              Two infrared sensor modules providing digital
+              sensor-state inputs.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Processing unit</dt>
+            <dd>
+              Arduino Uno R3 processing sensor inputs according
+              to the programmed control logic.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Visual output</dt>
+            <dd>
+              Three status LEDs — green, orange and red —
+              indicating different experimental conditions.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Audio output</dt>
+            <dd>
+              Buzzer providing intermittent and continuous
+              audible alerts.
+            </dd>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- TECHNOLOGIES -->
+      <div class="card">
+
+        <h3>Technologies and components used</h3>
+
+        <div class="kv">
+
+          <div class="kv-row">
+            <dt>Arduino Uno R3</dt>
+            <dd>
+              Microcontroller development board used to read
+              sensor states and execute the programmed
+              monitoring logic.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Infrared (IR) Sensors</dt>
+            <dd>
+              Two IR obstacle sensor modules used to investigate
+              changes in optical response under different
+              experimental obstruction conditions.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>KiCad 9.0</dt>
+            <dd>
+              Electronic schematic design, PCB layout development
+              and three-dimensional PCB visualisation.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Embedded C / Arduino</dt>
+            <dd>
+              Programming the microcontroller to interpret
+              sensor inputs and control the output indicators.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>LED indicators</dt>
+            <dd>
+              Green, orange and red LEDs providing visual
+              indication of the programmed system states.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Buzzer</dt>
+            <dd>
+              Producing intermittent and continuous audible
+              alerts according to the sensor combination.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>PCB fabrication</dt>
+            <dd>
+              Copper-board etching, component soldering and
+              physical assembly of the designed circuit.
+            </dd>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PCB SPECIFICATIONS -->
+      <div class="card">
+
+        <h3>PCB design specifications</h3>
+
+        <div class="kv">
+
+          <div class="kv-row">
+            <dt>PCB dimensions</dt>
+            <dd>152 mm × 110 mm</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Track width</dt>
+            <dd>2 mm</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Via diameter</dt>
+            <dd>1.5 mm</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>PCB design software</dt>
+            <dd>KiCad 9.0</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Copper layer</dt>
+            <dd>Bottom copper layer (B.Cu)</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Design process</dt>
+            <dd>
+              Component placement → Track routing → PCB layout
+              → Fabrication → Assembly
+            </dd>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- KEY FEATURES -->
+      <div class="card">
+
+        <h3>Key features</h3>
+
+        <ul style="color:var(--text-muted);padding-left:18px;margin:0;">
+
+          <li>Two-channel infrared sensor input arrangement.</li>
+
+          <li>Arduino-based sensor monitoring and control logic.</li>
+
+          <li>Three-level visual indication using green, orange
+            and red LEDs.</li>
+
+          <li>Intermittent buzzer alerts for single-sensor
+            obstruction states.</li>
+
+          <li>Continuous buzzer alert when both sensor inputs
+            indicate obstruction.</li>
+
+          <li>Custom-designed PCB developed using KiCad 9.0.</li>
+
+          <li>Physical PCB fabrication, soldering and assembly.</li>
+
+          <li>Experimental verification of sensor and output
+            behaviour.</li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- OPERATING LOGIC -->
+      <div class="card">
+
+        <h3>Operating logic</h3>
+
+        <p>
+          The Arduino monitors the digital outputs of both IR
+          sensor modules. The combination of their input states
+          determines the visual and audible output.
+        </p>
+
+        <div class="kv">
+
+          <div class="kv-row">
+            <dt>Both sensors = 1</dt>
+            <dd>
+              Green LED ON. This represents the normal
+              experimental sensing condition.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Sensor 1 = 1, Sensor 2 = 0</dt>
+            <dd>
+              Orange LED ON with intermittent buzzer sound.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Sensor 1 = 0, Sensor 2 = 1</dt>
+            <dd>
+              Orange LED ON with intermittent buzzer sound.
+            </dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Both sensors = 0</dt>
+            <dd>
+              Red LED ON with continuous buzzer sound.
+            </dd>
+          </div>
+
+        </div>
+
+        <p style="margin-top:16px;">
+          <strong>Note:</strong> The input values represent the
+          digital states used in the prototype's programmed logic.
+          They are not direct measurements of cotton-lint mass
+          or particulate concentration.
+        </p>
+
+      </div>
+
+
+      <!-- DEVELOPMENT PROCESS -->
+      <div class="card">
+
+        <h3>Hardware development process</h3>
+
+        <p>
+          The prototype was developed through a sequence of
+          electronic design, PCB fabrication and hardware
+          integration stages.
+        </p>
+
+        <ol style="color:var(--text-muted);padding-left:20px;margin:0;">
+
+          <li>
+            <strong>PCB design:</strong>
+            Circuit schematic and PCB layout prepared using KiCad.
+          </li>
+
+          <li>
+            <strong>PCB etching:</strong>
+            Copper board processed to form the designed
+            circuit tracks.
+          </li>
+
+          <li>
+            <strong>Component soldering:</strong>
+            Electronic components mounted and soldered onto
+            the fabricated board.
+          </li>
+
+          <li>
+            <strong>PCB assembly:</strong>
+            Fabricated PCB integrated with the Arduino,
+            sensors and output components.
+          </li>
+
+        </ol>
+
+      </div>
+
+
+      <!-- TESTING -->
+      <div class="card">
+
+        <h3>Testing and validation</h3>
+
+        <p>
+          Experimental testing focused on sensor responses,
+          programmed controller behaviour and the operation
+          of visual and audible indicators.
+        </p>
+
+        <ul style="color:var(--text-muted);padding-left:18px;margin:0;">
+
+          <li>
+            <strong>Sensor testing:</strong>
+            Verified IR sensor output states under experimental
+            sensing conditions.
+          </li>
+
+          <li>
+            <strong>Controller testing:</strong>
+            Checked sensor input readings and programmed
+            control logic.
+          </li>
+
+          <li>
+            <strong>Indicator testing:</strong>
+            Checked green, orange and red LED operation.
+          </li>
+
+          <li>
+            <strong>Audible alert testing:</strong>
+            Verified intermittent and continuous buzzer behaviour.
+          </li>
+
+          <li>
+            <strong>System testing:</strong>
+            Evaluated the assembled prototype within the
+            experimental sensing arrangement.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- GALLERY -->
+      <div class="doc-section">
+
+        <h3>Prototype development gallery</h3>
+
+        <p>
+          From the initial PCB layout to the fabricated and
+          assembled experimental hardware.
+        </p>
+
+        <div class="gallery-slot">
+
+          <img class="appcg-screen" src="images/cotton-lint-gallery.png"
+            alt="Cotton-lint monitoring system PCB design and hardware development">
+          
+        </div>
+      <a style="margin-top: 3px;" href="https://photos.app.goo.gl/eyiuudrmCA5oSHGn6"
+                  class="btn btn-outline btn-sm" target="_blank" rel="noopener">
+                  View Gallery
+      </a>
+      </div>
+
+
+      <!-- OBSERVATIONS AND LIMITATIONS -->
+      <div class="card">
+
+        <h3>Observations and limitations</h3>
+
+        <h4>Experimental observations</h4>
+
+        <ul style="color:var(--text-muted);padding-left:18px;">
+
+          <li>
+            Optical sensor responses changed under different
+            experimental obstruction conditions.
+          </li>
+
+          <li>
+            The Arduino translated sensor states into visual
+            and audible alerts.
+          </li>
+
+          <li>
+            The prototype demonstrated a basic staged
+            alert mechanism.
+          </li>
+
+        </ul>
+
+        <h4>Current limitations</h4>
+
+        <ul style="color:var(--text-muted);padding-left:18px;margin-bottom:0;">
+
+          <li>
+            IR obstacle sensors are not quantitative lint
+            or particulate measurement devices.
+          </li>
+
+          <li>
+            Sensor response depends on optical alignment
+            and experimental conditions.
+          </li>
+
+          <li>
+            The system has not been calibrated against a
+            reference measurement instrument.
+          </li>
+
+          <li>
+            The prototype has not been validated in a
+            real industrial environment.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- FUTURE SCOPE -->
+      <div class="card">
+
+        <h3>Future improvements</h3>
+
+        <p>
+          Further development can improve the sensing method
+          and expand the prototype towards more reliable
+          filter-condition monitoring.
+        </p>
+
+        <ul style="color:var(--text-muted);padding-left:18px;margin:0;">
+
+          <li>
+            Develop a more controlled optical sensing arrangement.
+          </li>
+
+          <li>
+            Integrate quantitative optical signal acquisition
+            and calibration.
+          </li>
+
+          <li>
+            Introduce data logging and trend analysis to
+            observe changes over time.
+          </li>
+
+          <li>
+            Conduct extended testing under realistic
+            industrial conditions.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- LEARNING OUTCOMES -->
+      <div class="doc-section">
+
+        <h3>What I learned</h3>
+
+        <ul style="color:var(--text-muted);padding-left:18px;margin:0;">
+
+          <li>
+            Designing electronic schematics and PCB layouts
+            using KiCad.
+          </li>
+
+          <li>
+            Understanding digital sensor inputs and
+            microcontroller-based control systems.
+          </li>
+
+          <li>
+            Programming Arduino to process multiple sensor
+            input combinations.
+          </li>
+
+          <li>
+            Integrating visual indicators and audible alerts
+            with embedded hardware.
+          </li>
+
+          <li>
+            Practical experience in PCB etching, soldering
+            and hardware assembly.
+          </li>
+
+          <li>
+            Testing electronic circuits and evaluating
+            prototype limitations.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- PROJECT OUTCOME -->
+      <div class="card">
+
+        <h3>Project outcome</h3>
+
+        <p>
+          A low-cost, PCB-based optical monitoring prototype
+          was designed and developed to investigate
+          cotton-lint accumulation through sensor responses.
+        </p>
+
+        <p>
+          The project brought together electronic circuit
+          design, PCB fabrication, Arduino-based processing
+          and multi-level alert indication in a physical
+          experimental prototype.
+        </p>
+
+        <p>
+          It represents an initial step towards accessible
+          optical monitoring approaches for filter-maintenance
+          applications.
+        </p>
+
+      </div>
+
+
+      <!-- TEAM -->
+      <div class="card">
+
+        <h3>Project team</h3>
+
+        <p>
+          Developed as a team project for the
+          <strong>TN Skills Hackathon — PCB Design and Testing</strong>.
+        </p>
+
+        <div class="kv">
+
+          <div class="kv-row">
+            <dt>M. Balakrishnan</dt>
+            <dd>Project team member</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>S. Sharon</dt>
+            <dd>Project team member</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>E. G. Kandasamy</dt>
+            <dd>Project team member</dd>
+          </div>
+
+          <div class="kv-row">
+            <dt>Institution</dt>
+            <dd>Sankar Polytechnic College</dd>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PROJECT LINKS -->
+      <div class="btn-row">
+
+        <a href="projects.html" class="btn btn-outline">
+          Back to Projects
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer">
+
+    <div class="wrap footer-grid">
+
+      <div>
+        <p>Balakrishnan M. — ECE student, future astronomer.</p>
+
+        <p class="footer-note">
+          Built with HTML, CSS &amp; JavaScript.
+          © <span data-year></span>
+        </p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
